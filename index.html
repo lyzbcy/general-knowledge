@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>通用知识 · 学习地图合集</title>
+<link rel="icon" href="考驾照/img/sticker/mascot.png">
+<style>
+:root{
+  --cream:#FAF6EB;
+  --paper:#F3EDDD;
+  --forest:#1E3A24;
+  --sky:#BCD8EE;
+  --sage:#AFCDA8;
+  --ink:#1A2018;
+  --marker:#F5E08A;
+  --brick:#B5482A;
+  --font-display:"Archivo Black","Noto Sans SC","PingFang SC",sans-serif;
+  --font-head:"Poppins","Noto Sans SC","PingFang SC",sans-serif;
+  --font-body:-apple-system,"PingFang SC","Noto Sans SC",sans-serif;
+  --radius-card:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:var(--font-body);
+  background:var(--cream);
+  color:var(--ink);
+  line-height:1.7;
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+}
+/* hero */
+.hero{
+  background:var(--forest);color:#EAF3E6;
+  padding:54px 24px 46px;text-align:center;
+}
+.hero .mascot{
+  width:84px;height:84px;border-radius:50%;object-fit:cover;
+  background:#fff;border:4px solid var(--marker);margin-bottom:14px;
+}
+.hero h1{font-family:var(--font-display);font-size:2rem;color:#fff;letter-spacing:.5px;margin-bottom:8px;}
+.hero p{color:#CFE3C7;font-size:.96rem;max-width:560px;margin:0 auto;}
+.hero .stat{font-family:monospace;color:var(--marker);}
+/* 主体 */
+.wrap{max-width:1000px;width:100%;margin:0 auto;padding:40px 24px;flex:1;}
+.wrap > h2{
+  font-family:var(--font-head);font-size:1.35rem;color:var(--forest);
+  margin-bottom:6px;
+}
+.wrap .sub{color:#7A6E54;font-size:.9rem;margin-bottom:26px;}
+/* 卡片网格 */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+  gap:20px;
+}
+.card{
+  background:#fff;border:1px solid #E6DCC2;border-radius:var(--radius-card);
+  padding:0;overflow:hidden;text-decoration:none;color:inherit;
+  transition:transform .18s,box-shadow .18s;border-top:5px solid var(--sage);
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 8px 20px rgba(30,58,36,.12);}
+.card .thumb{
+  height:120px;background:var(--paper);
+  display:flex;align-items:center;justify-content:center;font-size:2.6rem;
+}
+.card .body{padding:16px 18px 18px;flex:1;display:flex;flex-direction:column;}
+.card .tag{
+  display:inline-block;font-size:.7rem;font-family:monospace;
+  background:var(--sage);color:#23451F;padding:2px 9px;border-radius:999px;
+  align-self:flex-start;margin-bottom:8px;
+}
+.card h3{font-family:var(--font-head);color:var(--forest);font-size:1.1rem;margin-bottom:6px;}
+.card p{font-size:.88rem;color:#5A5040;flex:1;}
+.card .go{margin-top:12px;color:var(--brick);font-weight:600;font-size:.86rem;}
+/* 即将上线卡片 */
+.card.soon{opacity:.62;border-top-color:#D8C9A8;}
+.card.soon .thumb{background:#EFE9D8;}
+.card.soon .tag{background:#E0D6BB;color:#8A7E5A;}
+.card.soon .go{color:#8A7E5A;}
+/* 底部署名 */
+footer{
+  text-align:center;padding:26px 24px 36px;font-size:.82rem;color:#7A6E54;
+}
+footer a{color:#1d70b8;text-decoration:underline;font-weight:700;}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <img class="mascot" src="考驾照/img/sticker/mascot.png" alt="捞鱼">
+  <h1>通用知识 · 学习地图合集</h1>
+  <p>捞鱼把各种「想真正学懂、不想糊弄」的知识，做成了一张张能交互、能复习、能复盘的理解地图。<br>
+  目前 <span class="stat" id="cnt">…</span> 个栏目上线，持续更新中。</p>
+</section>
+
+<div class="wrap">
+  <h2>📚 所有栏目</h2>
+  <p class="sub">点击卡片进入对应学习地图。新栏目会陆续加入。</p>
+
+  <div class="grid" id="grid">
+
+    <!-- 考驾照（已上线） -->
+    <a class="card" href="考驾照/C2自动挡驾照复习地图 - 理解地图.html">
+      <div class="thumb">🚗</div>
+      <div class="body">
+        <span class="tag">已上线</span>
+        <h3>考驾照 · C2 自动挡</h3>
+        <p>科目二 + 科目三复习地图，针对自动挡与苏州观山考场，含直角转弯失分复盘与 10 道互动关卡。</p>
+        <div class="go">进入学习地图 →</div>
+      </div>
+    </a>
+
+    <!-- 占位：炒股 -->
+    <div class="card soon">
+      <div class="thumb">📈</div>
+      <div class="body">
+        <span class="tag">敬请期待</span>
+        <h3>炒股 · 投资基础</h3>
+        <p>从基本面、估值到技术分析的系统化理解地图。规划中。</p>
+        <div class="go">即将上线</div>
+      </div>
+    </div>
+
+    <!-- 占位：学外语 -->
+    <div class="card soon">
+      <div class="thumb">🗣️</div>
+      <div class="body">
+        <span class="tag">敬请期待</span>
+        <h3>学外语 · 语言学习</h3>
+        <p>语法、词汇、听说训练的学习地图合集。规划中。</p>
+        <div class="go">即将上线</div>
+      </div>
+    </div>
+
+    <!-- 占位：更多 -->
+    <div class="card soon">
+      <div class="thumb">✨</div>
+      <div class="body">
+        <span class="tag">敬请期待</span>
+        <h3>更多栏目</h3>
+        <p>还有更多想做的主题在路上。也欢迎告诉捞鱼你想看什么。</p>
+        <div class="go">即将上线</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  这个仓库收录捞鱼做的各类学习地图。<br>
+  由 <a href="https://lyzbcy.github.io/" target="_blank" rel="noopener">捞鱼</a> 制作
+</footer>
+
+<script>
+// 已上线栏目数 = 非占位卡片数（数据驱动，加栏目自动更新）
+document.getElementById('cnt').textContent =
+  document.querySelectorAll('#grid .card:not(.soon)').length;
+</script>
+
+</body>
+</html>
