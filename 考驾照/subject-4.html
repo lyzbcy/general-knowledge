@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>科目四 · 安全文明常识复习地图</title>
+<link rel="icon" href="img/sticker/mascot.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="layout">
+  <aside class="sidebar">
+    <a class="back-link" href="index.html">← 返回考驾照目录</a>
+    <h1>科目四<br>安全文明常识</h1>
+    <div class="sub">理论考试 · 50 题</div>
+    <div class="progress-wrap"><div id="barFill"></div></div>
+    <div id="barNum">0 / 0</div>
+    <ul class="nav">
+      <li><a href="#goal"><span class="no">01</span>学习目标</a></li>
+      <li><a href="#bg"><span class="no">02</span>零基础背景包</a></li>
+      <li><a href="#info"><span class="no">03</span>考试基本信息</a></li>
+      <li><a href="#mnemonic"><span class="no">04</span>速记口诀</a></li>
+      <li><a href="#fine"><span class="no">05</span>罚款/记分/吊销</a></li>
+      <li><a href="#judge"><span class="no">06</span>判断题技巧</a></li>
+      <li><a href="#multi"><span class="no">07</span>多选题技巧</a></li>
+      <li><a href="#task"><span class="no">08</span>闯关任务</a></li>
+      <li><a href="#miss"><span class="no">09</span>误解与边界</a></li>
+      <li><a href="#report-sec"><span class="no">10</span>学习报告</a></li>
+    </ul>
+  </aside>
+
+  <main class="main">
+
+    <div class="hero">
+      <img class="mascot" src="img/sticker/mascot.png" alt="捞鱼">
+      <div>
+        <h2>科目四 · 安全文明驾驶常识</h2>
+        <p>50 题理论｜90 分及格｜含 <span class="stat" id="quizCount">…</span> 道关卡</p>
+      </div>
+    </div>
+
+    <!-- 01 -->
+    <section id="goal">
+      <span class="sec-id">01 · 学习目标</span>
+      <h2>做完你要能做到</h2>
+      <div class="card">
+        <ul class="bul">
+          <li>说出科目四考试形式：50 题、90 分及格、错 <strong>6 题（12 分）即终止</strong>。</li>
+          <li>背熟罚款题口诀（"有2000选2000"）、吊销情形、关键记分。</li>
+          <li>掌握判断题"绝对词"规律（不得/严禁 → 对；可以/允许 → 错）。</li>
+          <li>知道多选题必须<strong>全部选对</strong>才得分，少选不得分。</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 02 -->
+    <section id="bg">
+      <span class="sec-id">02 · 零基础背景包</span>
+      <h2>读这份地图前先知道</h2>
+      <div class="card">
+        <span class="tag bg">背景①</span><b>科目四是"安全文明常识"理论考试</b>
+        <p>它不是"科目一到三的延伸"，而是<strong>独立的理论机考</strong>，核心围绕"如何安全开车、如何应对突发情况"。</p>
+      </div>
+      <div class="card">
+        <span class="tag bg">背景②</span><b>它的出题逻辑是"考意识"，不是"考数字"</b>
+        <p>绝大多数题考的是<strong>安全文明驾驶意识</strong>：让行、减速、礼让、不抢行。掌握这个底层逻辑，比死记硬背有效。</p>
+      </div>
+      <div class="card">
+        <span class="tag bg">背景③</span><b>它是驾考最后一关</b>
+        <p>科目三通过后即可考科目四。<strong>不限考试次数</strong>，但合格才能拿证。</p>
+      </div>
+    </section>
+
+    <!-- 03 -->
+    <section id="info">
+      <span class="sec-id">03 · 考试基本信息</span>
+      <h2>科目四怎么考</h2>
+      <table class="t">
+        <tr><th>项目</th><th>说明</th></tr>
+        <tr><td>题量</td><td>共 <strong>50 题</strong>（前 45 题单选/判断，最后 <strong>5 题多选</strong>）</td></tr>
+        <tr><td>分值</td><td>每题 2 分，满分 100 分</td></tr>
+        <tr><td>及格</td><td><strong>90 分</strong>及格</td></tr>
+        <tr><td>终止</td><td>累计错 <strong>6 题（12 分）即终止考试</strong>，不合格</td></tr>
+        <tr><td>次数</td><td><strong>不限次数</strong></td></tr>
+        <tr><td>形式</td><td>图片题、情景识别题、文字叙述题</td></tr>
+      </table>
+    </section>
+
+    <!-- 04 口诀 -->
+    <section id="mnemonic">
+      <span class="sec-id">04 · 速记口诀</span>
+      <h2>高频考点口诀</h2>
+      <div class="card">
+        <h3>距离口诀：口五站三</h3>
+        <p>题目里有"<strong>口</strong>"（如路口、急弯）选 <strong>50 米</strong>；有"<strong>站</strong>"（如公交站、加油站）选 <strong>30 米</strong>；其余选 <strong>150 米</strong>（如故障车放警告标志）。</p>
+      </div>
+      <div class="card">
+        <h3>让行口诀</h3>
+        <p><strong>转弯让直行</strong> · <strong>右转让左转</strong> · <strong>下坡让上坡</strong>（下坡车已中途时上坡让下坡）· <strong>靠山体的一方让不靠山体的</strong>。</p>
+      </div>
+      <div class="card">
+        <h3>速度口诀</h3>
+        <p>城市街道无中心线选 <strong>30</strong>，公路选 40；同方向一车道城市 50、公路 70。高速公路最低 60。</p>
+      </div>
+      <div class="card">
+        <h3>灯光口诀（科四也会考）</h3>
+        <p>雾天开<strong>雾灯 + 危险报警闪光灯</strong>；夜间会车/跟车用近光；超车用远近光交替。</p>
+      </div>
+    </section>
+
+    <!-- 05 罚 -->
+    <section id="fine">
+      <span class="sec-id">05 · 罚款 / 记分 / 吊销</span>
+      <h2>最易错的硬考点</h2>
+      <div class="card">
+        <h3>罚款口诀</h3>
+        <p>有 "<strong>2000</strong>" 选 2000，没 2000 选 "<strong>500</strong>"，没有 2000 以上和 1000 的，其他全选<strong>最大值</strong>。<strong>罚款判断题全选正确</strong>。</p>
+      </div>
+      <table class="t">
+        <tr><th>违法行为</th><th>记分</th></tr>
+        <tr><td>饮酒驾驶</td><td><b>12 分</b></td></tr>
+        <tr><td>肇事逃逸（不构成犯罪）</td><td><b>12 分</b></td></tr>
+        <tr><td>故意遮挡/污损号牌</td><td>9 分</td></tr>
+        <tr><td>超速 50% 以上</td><td>6 分</td></tr>
+        <tr><td>闯红灯（违反信号灯）</td><td>6 分</td></tr>
+        <tr><td>高速不按规定车道行驶</td><td>3 分</td></tr>
+      </table>
+      <div class="card">
+        <h3>吊销驾驶证情形（必考）</h3>
+        <ul class="bul">
+          <li><b>醉酒驾驶</b>：吊销驾驶证，<strong>5 年内</strong>不得重新取得（营运车 10 年），追究刑事责任。</li>
+          <li><b>再次饮酒驾驶被查</b>：拘留 + 罚款 + <strong>吊销驾驶证</strong>。</li>
+          <li>把车交给<strong>无证/醉酒</strong>的人驾驶 → 吊销。</li>
+          <li>驾驶<strong>拼装/报废车</strong>上路 → 吊销 + 强制报废 + 罚款。</li>
+          <li><b>饮酒驾驶</b>（非醉）：暂扣 6 个月 + 罚款 + 记 12 分（注意：是"暂扣"不是"吊销"）。</li>
+        </ul>
+        <span class="src"><b>原文依据</b>：知乎/驾考宝典科目四罚款记分汇总。</span>
+      </div>
+    </section>
+
+    <!-- 06 判断题 -->
+    <section id="judge">
+      <span class="sec-id">06 · 判断题技巧</span>
+      <h2>绝对词规律</h2>
+      <div class="card">
+        <h3>多为"对"的词</h3>
+        <p>带 <strong>"不得""严禁""迅速""立即""立即停车"</strong> 等绝对/限制性词语 → 多为<strong>正确</strong>。</p>
+      </div>
+      <div class="card">
+        <h3>多为"错"的词</h3>
+        <p>带 <strong>"可以""允许""迅速通过"</strong>（且无减速）→ 多为<strong>错误</strong>。</p>
+      </div>
+      <div class="card">
+        <h3>交警手势优先</h3>
+        <p><strong>交警手势与信号灯冲突时，以交警手势为准</strong>。</p>
+      </div>
+    </section>
+
+    <!-- 07 多选 -->
+    <section id="multi">
+      <span class="sec-id">07 · 多选题技巧</span>
+      <h2>最后 5 道多选题</h2>
+      <div class="warn">多选题<strong>多选、少选均不得分</strong>，必须全部选对才算正确。</div>
+      <div class="card">
+        <h3>高频多选场景</h3>
+        <ul class="bul">
+          <li><b>事故现场处置</b>：停车、开危险报警闪光灯、设警告标志、保护现场、抢救伤员、报警。</li>
+          <li><b>雾天行驶</b>：开雾灯、危险报警闪光灯、减速、保持距离、能见度极低时驶离高速。</li>
+          <li><b>车辆故障停车</b>：开危险报警闪光灯、放警告标志（普通路 50-100 米，高速 150 米外）、夜间开示廓灯和后位灯。</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 08 闯关 -->
+    <section id="task">
+      <span class="sec-id">08 · 闯关任务</span>
+      <h2>科四关卡</h2>
+
+      <div class="task" data-task="q1" data-answer="B"
+           data-ok="对！50 题，每题 2 分，满分 100，90 分及格。错 6 题（12 分）即终止。" data-no="科目四共 50 题，每题 2 分，满分 100，90 分及格。"
+           data-src="原文依据：03 考试基本信息" data-review="回到「03 考试基本信息」复习">
+        <div class="q"><span class="qno">Q1</span>科目四及格分是多少？</div>
+        <div class="opts">
+          <button class="opt" data-val="A">A. 80 分</button>
+          <button class="opt" data-val="B">B. 90 分</button>
+          <button class="opt" data-val="C">C. 60 分</button>
+          <button class="opt" data-val="D">D. 100 分</button>
+        </div>
+        <button class="check">检查</button>
+        <div class="feedback" aria-live="polite">选择后点击检查，这里会显示反馈。</div>
+      </div>
+
+      <div class="task" data-task="q2" data-answer="B"
+           data-ok="对！累计错 6 题（12 分）即终止考试、不合格。所以前面题要稳。" data-no="错 6 题（12 分）即终止。50 题容错空间小。"
+           data-src="原文依据：03 考试基本信息" data-review="回到「03 考试基本信息」复习">
+        <div class="q"><span class="qno">Q2</span>科目四累计错几题即终止考试？</div>
+        <div class="opts">
+          <button class="opt" data-val="A">A. 错 10 题</button>
+          <button class="opt" data-val="B">B. 错 6 题</button>
+          <button class="opt" data-val="C">C. 错 12 题</button>
+          <button class="opt" data-val="D">D. 错 1 题就终止</button>
+        </div>
+        <button class="check">检查</button>
+        <div class="feedback" aria-live="polite">选择后点击检查，这里会显示反馈。</div>
+      </div>
+
+      <div class="task" data-task="q3" data-answer="A"
+           data-ok="对！'口五站三'：有'口'选 50 米，有'站'选 30 米。" data-no="'口五站三'：有'口'（路口急弯）选 50 米，有'站'（公交站加油站）选 30 米。"
+           data-src="原文依据：04 速记口诀" data-review="回到「04 速记口诀」复习">
+        <div class="q"><span class="qno">Q3</span>"口五站三"口诀中，题目里有"站"（公交站/加油站）选多少米？</div>
+        <div class="opts">
+          <button class="opt" data-val="A">A. 30 米</button>
+          <button class="opt" data-val="B">B. 50 米</button>
+          <button class="opt" data-val="C">C. 100 米</button>
+          <button class="opt" data-val="D">D. 150 米</button>
+        </div>
+        <button class="check">检查</button>
+        <div class="feedback" aria-live="polite">选择后点击检查，这里会显示反馈。</div>
+      </div>
+
+      <div class="task" data-task="q4" data-answer="C"
+           data-ok="对！醉酒驾驶吊销驾驶证，5 年内不得重新取得（营运车 10 年），追究刑事责任。" data-no="醉酒驾驶：吊销驾驶证，5 年内不得重新取得。注意区分'饮酒'（暂扣6个月）和'醉酒'（吊销5年）。"
+           data-src="原文依据：05 吊销情形" data-review="回到「05 罚款/记分/吊销」复习">
+        <div class="q"><span class="qno">Q4</span>醉酒驾驶机动车的处罚是？</div>
+        <div class="opts">
+          <button class="opt" data-val="A">A. 暂扣驾驶证 6 个月</button>
+          <button class="opt" data-val="B">B. 罚款 200 元</button>
+          <button class="opt" data-val="C">C. 吊销驾驶证，5 年内不得重新取得</button>
+          <button class="opt" data-val="D">D. 记 6 分</button>
+        </div>
+        <button class="check">检查</button>
+        <div class="feedback" aria-live="polite">选择后点击检查，这里会显示反馈。</div>
+      </div>
+
+      <div class="task" data-task="q5" data-answer="A"
+           data-ok="对！'可以/允许'多为错，'不得/严禁'多为对。" data-no="判断题规律：'可以/允许'多为错，'不得/严禁'多为对。"
+           data-src="原文依据：06 判断题技巧" data-review="回到「06 判断题技巧」复习">
+        <div class="q"><span class="qno">Q5</span>判断题中，带"可以""允许""迅速通过"等词的，通常？</div>
+        <div class="opts">
+          <button class="opt" data-val="A">A. 多为错误</button>
+          <button class="opt" data-val="B">B. 多为正确</button>
+          <button class="opt" data-val="C">C. 一定错误</button>
+          <button class="opt" data-val="D">D. 一定正确</button>
+        </div>
+        <button class="check">检查</button>
+        <div class="feedback" aria-live="polite">选择后点击检查，这里会显示反馈。</div>
+      </div>
+
+      <div class="task" data-task="q6" data-multi="true" data-answer="A,B,C"
+           data-ok="全对！事故处置应选这几个。注意'迅速通过'是错的。" data-no="事故现场处置：停车、开危险报警闪光灯、设警告标志、保护现场、抢救伤员、报警。'迅速离开'是错的。"
+           data-src="原文依据：07 多选题技巧" data-review="回到「07 多选题技巧」复习">
+        <div class="q"><span class="qno">Q6</span>多选：发生交通事故后，驾驶人应采取哪些措施？</div>
+        <div class="opts">
+          <button class="opt" data-val="A">A. 立即停车并开启危险报警闪光灯</button>
+          <button class="opt" data-val="B">B. 保护现场</button>
+          <button class="opt" data-val="C">C. 抢救伤员并报警</button>
+          <button class="opt" data-val="D">D. 迅速驶离现场以免堵车</button>
+        </div>
+        <button class="check">检查</button>
+        <div class="feedback" aria-live="polite">选择后点击检查，这里会显示反馈。</div>
+      </div>
+
+      <div class="task" data-task="q7" data-answer="B"
+           data-ok="对！饮酒驾驶记 12 分（暂扣6个月+罚款）。注意区分：醉酒是吊销5年。" data-no="饮酒驾驶记 12 分。区分：饮酒=暂扣6个月+12分；醉酒=吊销5年。"
+           data-src="原文依据：05 记分表" data-review="回到「05 罚款/记分/吊销」复习">
+        <div class="q"><span class="qno">Q7</span>饮酒驾驶机动车，记几分？</div>
+        <div class="opts">
+          <button class="opt" data-val="A">A. 6 分</button>
+          <button class="opt" data-val="B">B. 12 分</button>
+          <button class="opt" data-val="C">C. 9 分</button>
+          <button class="opt" data-val="D">D. 3 分</button>
+        </div>
+        <button class="check">检查</button>
+        <div class="feedback" aria-live="polite">选择后点击检查，这里会显示反馈。</div>
+      </div>
+    </section>
+
+    <!-- 09 -->
+    <section id="miss">
+      <span class="sec-id">09 · 误解与边界</span>
+      <h2>科四常见坑</h2>
+      <div class="card">
+        <h3>误解①：多选题少选也能得部分分</h3>
+        <p><b>真相</b>：多选、少选<strong>均不得分</strong>，必须全部选对。</p>
+      </div>
+      <div class="card">
+        <h3>误解②：饮酒驾驶 = 吊销驾驶证</h3>
+        <p><b>真相</b>：饮酒驾驶是<strong>暂扣 6 个月 + 罚款 + 记 12 分</strong>；只有醉酒、再次饮酒、交车给无证/醉酒人、开报废车才吊销。<strong>别把"暂扣"和"吊销"搞混</strong>。</p>
+      </div>
+      <div class="card">
+        <h3>误解③：科四背答案就行</h3>
+        <p><b>真相</b>：题目会换数据、换场景。底层逻辑是<strong>安全意识</strong>——凡是"减速、停车、观察、礼让"的，方向上多半正确。</p>
+      </div>
+      <div class="warn"><b>边界</b>：交通法规会更新，记分/罚款标准<strong>以最新法规和驾考宝典题库为准</strong>。建议考前用 APP 刷最新题。</div>
+    </section>
+
+    <!-- 10 -->
+    <section id="report-sec">
+      <span class="sec-id">10 · 学习报告</span>
+      <h2>生成你的科目四报告</h2>
+      <div class="report-box">
+        <div class="rep-btns">
+          <button id="genReport">生成学习报告</button>
+          <button id="copyReport" class="alt">复制报告</button>
+        </div>
+        <div id="report">（点击"生成学习报告"后显示完成情况与错题清单。）</div>
+      </div>
+      <div class="wrong-box" style="margin-top:14px;">
+        <h3>📋 错题回流区</h3>
+        <ul id="wrongBox"><li style="color:#888">还没有错题。答错的题会自动收集到这里。</li></ul>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<footer>
+  这个工具帮你梳理科四考点和记忆点，建议配合驾考宝典刷最新题。祝你一把过 🎉<br>
+  由 <a href="https://lyzbcy.github.io/" target="_blank" rel="noopener">捞鱼</a> 制作
+</footer>
+
+<div class="float-btn" id="floatBtn">🐟 关于捞鱼</div>
+<div class="modal-mask" id="modalMask">
+  <div class="modal">
+    <button class="close" id="closeModal">×</button>
+    <div class="author">
+      <img src="https://s41.ax1x.com/2025/12/05/pZmPZPH.png" alt="捞鱼">
+      <div>
+        <div class="name">捞鱼</div>
+        <div class="sig">「一个弱小但有梦想的开发者」</div>
+        <span class="studio">捞鱼工作室</span><br>
+        <a class="goto" href="https://lyzbcy.github.io/about/" target="_blank" rel="noopener">了解更多 →</a>
+      </div>
+    </div>
+    <div class="qr-grid">
+      <div class="qr-cell"><div class="ttl">QQ 学习群</div><img src="img/sticker/qq-group.jpg" alt="QQ群二维码"><div class="desc">扫码进群一起学习</div></div>
+      <div class="qr-cell"><div class="ttl">赞赏支持</div><img src="img/sticker/reward-qr.jpg" alt="赞赏二维码"><div class="desc">请捞鱼喝杯奶茶</div></div>
+      <div class="qr-cell">
+        <div class="ttl">微信表情包</div>
+        <div class="sticker-row"><img src="img/sticker/ok.png" alt=""><img src="img/sticker/no.png" alt=""><img src="img/sticker/study.png" alt=""></div>
+        <img src="img/sticker/sticker-qr.png" alt="微信表情包二维码">
+        <div class="desc">📱 长按或扫码使用</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var qc=document.getElementById('quizCount');
+  if(qc)qc.textContent=document.querySelectorAll('.task').length;
+  var mask=document.getElementById('modalMask');
+  document.getElementById('floatBtn').addEventListener('click',function(){mask.classList.add('open');});
+  document.getElementById('closeModal').addEventListener('click',function(){mask.classList.remove('open');});
+  mask.addEventListener('click',function(e){if(e.target===mask)mask.classList.remove('open');});
+})();
+</script>
+
+<script>
+(function(){
+  "use strict";
+  function $all(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s));}
+  function selectedVals(t){return $all('.opt.selected',t).map(function(o){return o.getAttribute('data-val');}).sort();}
+  function setFb(t,state,html){var fb=t.querySelector('.feedback');if(!fb)return;fb.className='feedback'+(state?(' '+state):'');fb.innerHTML=html;}
+  function updateBar(){
+    var all=$all('.task'),done=$all('.task[data-answered="1"]');
+    var fill=document.getElementById('barFill'),num=document.getElementById('barNum');
+    if(fill)fill.style.width=all.length?(done.length/all.length*100)+'%':'0%';
+    if(num)num.textContent=done.length+' / '+all.length;
+  }
+  function renderWrong(){
+    var box=document.getElementById('wrongBox');if(!box)return;
+    var wrong=$all('.task[data-answered="1"][data-correct="0"]');
+    if(!wrong.length){box.innerHTML='<li style="color:#888">还没有错题。答错的题会自动收集到这里。</li>';return;}
+    box.innerHTML='';
+    wrong.forEach(function(t){var li=document.createElement('li');li.textContent='【'+(t.getAttribute('data-task')||'')+'】'+(t.getAttribute('data-review')||'回到对应模块复习');box.appendChild(li);});
+  }
+  function check(t){
+    var type=t.getAttribute('data-type'),ok=false;
+    if(type==='selects'){
+      var sels=$all('select.match',t),allok=true,empty=false;
+      sels.forEach(function(s){if(!s.value)empty=true;if(s.value!==s.getAttribute('data-correct'))allok=false;});
+      if(empty){setFb(t,'no','请先把每一项都选好再检查。');return;}
+      ok=allok;
+    }else{
+      var sel=selectedVals(t);
+      if(!sel.length){setFb(t,'no','请先选择一个选项再检查。');return;}
+      var ans=(t.getAttribute('data-answer')||'').split(',').map(function(x){return x.trim();}).sort();
+      ok=(sel.join('|')===ans.join('|'));
+    }
+    var body=ok?(t.getAttribute('data-ok')||'回答正确。'):(t.getAttribute('data-no')||'再想想。');
+    var src=t.getAttribute('data-src');
+    setFb(t,ok?'ok':'no',(ok?'✅ ':'❌ ')+body+(src?('<span class="src">'+src+'</span>'):''));
+    t.setAttribute('data-answered','1');t.setAttribute('data-correct',ok?'1':'0');
+    updateBar();renderWrong();
+  }
+  function genReport(){
+    var box=document.getElementById('report');if(!box)return;
+    var all=$all('.task'),done=$all('.task[data-answered="1"]'),right=$all('.task[data-answered="1"][data-correct="1"]');
+    var lines=['=== 科目四学习报告 ===','完成题目：'+done.length+' / '+all.length,'答对：'+right.length+' 题',''];
+    var wrong=$all('.task[data-answered="1"][data-correct="0"]');
+    if(wrong.length){lines.push('我答错的题（建议复习）：');wrong.forEach(function(t){lines.push('- '+(t.getAttribute('data-task')||'')+'：'+(t.getAttribute('data-review')||''));});}
+    else{lines.push('暂无错题。');}
+    box.textContent=lines.join('\n');
+  }
+  document.addEventListener('click',function(e){
+    var c=e.target.closest?e.target:null;
+    var opt=c&&e.target.closest('.opt');
+    if(opt){var t=opt.closest('.task');if(!t)return;
+      if(t.getAttribute('data-multi')==='true'){opt.classList.toggle('selected');}
+      else{$all('.opt',t).forEach(function(o){o.classList.remove('selected');});opt.classList.add('selected');}
+      return;}
+    var btn=c&&e.target.closest('.check');
+    if(btn){var tk=btn.closest('.task');if(tk)check(tk);return;}
+    if(e.target&&e.target.id==='genReport'){genReport();return;}
+    if(e.target&&e.target.id==='copyReport'){var r=document.getElementById('report');if(r&&navigator.clipboard)navigator.clipboard.writeText(r.textContent);return;}
+  });
+  function init(){updateBar();renderWrong();}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
+</script>
+
+</body>
+</html>

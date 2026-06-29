@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>科目三 · 路考复习地图</title>
+<link rel="icon" href="img/sticker/mascot.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="layout">
+  <aside class="sidebar">
+    <a class="back-link" href="index.html">← 返回考驾照目录</a>
+    <h1>科目三<br>道路驾驶</h1>
+    <div class="sub">苏州观山考场 · 自动挡</div>
+    <div class="progress-wrap"><div id="barFill"></div></div>
+    <div id="barNum">0 / 0</div>
+    <ul class="nav">
+      <li><a href="#goal"><span class="no">01</span>学习目标</a></li>
+      <li><a href="#bg"><span class="no">02</span>零基础背景包</a></li>
+      <li><a href="#flow"><span class="no">03</span>路考全流程</a></li>
+      <li><a href="#light"><span class="no">04</span>灯光模拟口诀</a></li>
+      <li><a href="#fail"><span class="no">05</span>直接挂项清单</a></li>
+      <li><a href="#core"><span class="no">06</span>核心判断</a></li>
+      <li><a href="#concept"><span class="no">07</span>关键概念</a></li>
+      <li><a href="#task"><span class="no">08</span>闯关任务</a></li>
+      <li><a href="#miss"><span class="no">09</span>误解与边界</a></li>
+      <li><a href="#report-sec"><span class="no">10</span>学习报告</a></li>
+    </ul>
+  </aside>
+
+  <main class="main">
+
+    <div class="hero">
+      <img class="mascot" src="img/sticker/mascot.png" alt="捞鱼">
+      <div>
+        <h2>科目三 · 道路驾驶技能</h2>
+        <p>自动挡路考｜苏州观山 4 条线｜含 <span class="stat" id="quizCount">…</span> 道关卡</p>
+      </div>
+    </div>
+
+    <!-- 01 -->
+    <section id="goal">
+      <span class="sec-id">01 · 学习目标</span>
+      <h2>做完你要能做到</h2>
+      <div class="card">
+        <ul class="bul">
+          <li><strong>背熟夜间灯光模拟 7 类场景的口诀</strong>，5 秒内反应。</li>
+          <li>说出科三<strong>直接不合格</strong>的至少 4 个动作（斑马线不点刹、带挡打车、灯光超时、转向灯不足 3 秒）。</li>
+          <li>说出苏州观山科三 4 条线的特点（重点 2 号线）。</li>
+          <li>区分自动挡科三与手动挡的差异（<strong>无手动加减挡</strong>）。</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 02 -->
+    <section id="bg">
+      <span class="sec-id">02 · 零基础背景包</span>
+      <h2>读这份地图前先知道</h2>
+      <div class="card">
+        <span class="tag bg">背景①</span><b>科三考的不是"开得溜"，是"安全意识"</b>
+        <p>很多直接挂的项目（带挡打车、斑马线不点刹、转向灯不足 3 秒）本质都是<strong>安全/程序动作缺失</strong>，机器直接判 100 分。</p>
+      </div>
+      <div class="card">
+        <span class="tag bg">背景②</span><b>自动挡没有加减挡操作</b>
+        <p>C2 科三<strong>少了"加减挡操作"这一项</strong>（手动挡要考）。你不用管挡位切换，全程 D 挡。</p>
+      </div>
+      <div class="card">
+        <span class="tag bg">背景③</span><b>苏州观山 4 条线</b>
+        <p>科三有 <strong>1/2/3/4 号线</strong>，其中 <strong>2 号线走向、项目顺序与其他三条差异最大</strong>，需重点记。考试里程不少于 3 公里。</p>
+      </div>
+    </section>
+
+    <!-- 03 流程 -->
+    <section id="flow">
+      <span class="sec-id">03 · 路考全流程</span>
+      <h2>科目三项目（约 15 项，按顺序）</h2>
+      <div class="flow">
+        <div class="flow-step"><span class="num">1</span>上车准备（座椅/后视镜/安全带/仪表）</div>
+        <div class="flow-step hot"><span class="num">2</span><b>模拟夜间灯光</b>（5 秒内操作，超时直接挂）</div>
+        <div class="flow-step"><span class="num">3</span>起步（左转向灯 + 观察后视镜 + 松手刹）</div>
+        <div class="flow-step"><span class="num">4</span>直线行驶（目光放远，不画龙）</div>
+        <div class="flow-step"><span class="num">5</span>变更车道（转向灯满 3 秒再动方向）</div>
+        <div class="flow-step"><span class="num">6</span>直行通过路口（减速观察）</div>
+        <div class="flow-step"><span class="num">7</span>路口左转 / 右转</div>
+        <div class="flow-step hot"><span class="num">8</span>通过人行横道（<b>斑马线必须点刹</b>，不点直接挂）</div>
+        <div class="flow-step"><span class="num">9</span>通过学校区域 / 公共汽车站（减速 30 以下）</div>
+        <div class="flow-step"><span class="num">10</span>会车 / 超车 / 掉头</div>
+        <div class="flow-step hot"><span class="num">11</span><b>靠边停车</b>（右转向灯，车身距边线 30cm 以内）</div>
+      </div>
+    </section>
+
+    <!-- 04 灯光 -->
+    <section id="light">
+      <span class="sec-id">04 · 灯光模拟口诀</span>
+      <h2>夜间灯光 7 类场景</h2>
+      <p style="font-size:.86rem;color:#7A6E54;">系统语音播报场景后，<strong>5 秒内</strong>完成对应灯光操作，超时直接不合格。</p>
+      <table class="t">
+        <tr><th>场景（听到的关键词）</th><th>应操作</th></tr>
+        <tr><td>夜间通过急弯/坡路/拱桥/人行横道/无信号路口、超越前方车辆</td><td><b>远近光交替</b>（往后拉两下）</td></tr>
+        <tr><td>夜间同方向近距离跟车、夜间会车、夜间路口左/右转</td><td><b>近光灯</b></td></tr>
+        <tr><td>夜间在无照明或照明不良道路行驶</td><td><b>远光灯</b></td></tr>
+        <tr><td>夜间在道路上发生故障/事故难以移动</td><td><b>示廓灯 + 危险报警闪光灯（双闪）</b></td></tr>
+      </table>
+      <div class="note"><b>口诀</b>：通过/超越 → 交替；跟车/会车/转弯 → 近光；照明不良 → 远光；故障难移 → 示廓+双闪。</div>
+    </section>
+
+    <!-- 05 直接挂 -->
+    <section id="fail">
+      <span class="sec-id">05 · 直接挂项清单</span>
+      <h2>这些动作 = 100 分直接不合格</h2>
+      <div class="card">
+        <ul class="bul">
+          <li><b>斑马线前不点刹车</b>（即便已减速也要做点刹动作）</li>
+          <li><b>带挡打车</b>（未回空挡就启动）</li>
+          <li><b>灯光模拟 5 秒内未操作</b>或操作错误</li>
+          <li><b>转向灯没打满 3 秒就动方向</b></li>
+          <li><b>压实线</b>变道/压路口双实线</li>
+          <li><b>车门未关好起步</b>、<b>不系安全带</b>起步</li>
+        </ul>
+        <span class="src"><b>原文依据</b>：太平洋汽车/知乎科三高频扣分点汇总。</span>
+      </div>
+    </section>
+
+    <!-- 06 核心判断 -->
+    <section id="core">
+      <span class="sec-id">06 · 核心判断</span>
+      <h2>科三 5 条核心判断</h2>
+      <div class="card">
+        <span class="tag fact">事实</span><b>① 斑马线不点刹、带挡打车、灯光超时 = 直接不合格。</b>
+        <span class="src"><b>原文依据</b>：太平洋汽车/知乎科三攻略高频扣分点。</span>
+      </div>
+      <div class="card">
+        <span class="tag fact">事实</span><b>② 起步/变道/转弯/靠边/超车，转向灯必须打满 3 秒再动方向。</b>
+      </div>
+      <div class="card">
+        <span class="tag infer">推论</span><b>③ 观山科三要重点记 2 号线。</b>
+        <span class="src"><b>原文依据</b>：知乎/抖音观山科三攻略——"2 号线方向不同，项目顺序也不同"。</span>
+      </div>
+      <div class="card">
+        <span class="tag fact">事实</span><b>④ 自动挡科三无"加减挡操作"项目，全程 D 挡。</b>
+      </div>
+      <div class="card">
+        <span class="tag judge">判断</span><b>⑤ 科三本质考安全意识，不是驾驶技巧。</b>
+        <p>凡是涉及"减速、停车、观察、礼让"的，基本是正确选项方向。</p>
+      </div>
+    </section>
+
+    <!-- 07 概念 -->
+    <section id="concept">
+      <span class="sec-id">07 · 关键概念</span>
+      <h2>5 个关键概念</h2>
+      <div class="card">
+        <h3>① 5 秒灯光窗口</h3>
+        <p>语音播报一个场景后，必须在 <strong>5 秒内</strong>完成对应灯光。超时直接挂。口诀要背到条件反射。</p>
+      </div>
+      <div class="card">
+        <h3>② 3 秒转向灯</h3>
+        <p>凡需打转向灯的项目（起步/变道/转弯/靠边/超车），灯光亮起后<strong>至少满 3 秒</strong>才能动方向盘。<b>心法</b>：打灯后默念"一二三"再动方向。</p>
+      </div>
+      <div class="card">
+        <h3>③ 点刹（斑马线/路口/学校）</h3>
+        <p>通过人行横道、无信号路口、学校/公交站时，<strong>轻踩刹车减速</strong>给传感器明确信号。<b>即便已减速也要做点刹动作</b>，否则直接挂。</p>
+      </div>
+      <div class="card">
+        <h3>④ 靠边停车 30cm</h3>
+        <p>车身距右边线 <strong>30cm 以内不扣分</strong>，30~50cm 扣分，超 50cm 不合格。参考点：雨刷点或引擎盖 1/3 对边线。</p>
+      </div>
+      <div class="card">
+        <h3>⑤ 直线行驶"看远"</h3>
+        <p>目光放远处（约 100 米外），用余光感知车道，方向盘微调。盯着车头会画龙。</p>
+      </div>
+    </section>
+
+    <!-- 08 闯关 -->
+    <section id="task">
+      <span class="sec-id">08 · 闯关任务</span>
+      <h2>科三关卡</h2>
+
+      <div class="task" data-task="q1" data-answer="A"
+           data-ok="对！通过/超越 → 远近光交替。急弯、坡路、拱桥、人行横道、无信号路口都属'通过'。" data-no="口诀：通过/超越 → 远近光交替（往后拉两下）。"
+           data-src="原文依据：04 灯光口诀 / 深圳交警科三说明" data-review="回到「04 灯光模拟口诀」复习">
+        <div class="q"><span class="qno">Q1</span>灯光模拟：听到"夜间通过急弯、坡路、人行横道"，应？</div>
+        <div class="opts">
+          <button class="opt" data-val="A">A. 远近光灯交替使用</button>
+          <button class="opt" data-val="B">B. 近光灯</button>
+          <button class="opt" data-val="C">C. 远光灯</button>
+          <button class="opt" data-val="D">D. 关闭所有灯光</button>
+        </div>
+        <button class="check">检查</button>
+        <div class="feedback" aria-live="polite">选择后点击检查，这里会显示反馈。</div>
+      </div>
+
+      <div class="task" data-task="q2" data-answer="A"
+           data-ok="对！跟车/会车/转弯 → 近光灯。" data-no="跟车、会车、转弯都用近光灯，避免晃到他人。"
+           data-src="原文依据：04 灯光口诀" data-review="回到「04 灯光模拟口诀」复习">
+        <div class="q"><span class="qno">Q2</span>灯光模拟：听到"夜间同方向近距离跟车行驶"，应？</div>
+        <div class="opts">
+          <button class="opt" data-val="A">A. 近光灯</button>
+          <button class="opt" data-val="B">B. 远光灯</button>
+          <button class="opt" data-val="C">C. 远近光交替</button>
+          <button class="opt" data-val="D">D. 示廓灯 + 双闪</button>
+        </div>
+        <button class="check">检查</button>
+        <div class="feedback" aria-live="polite">选择后点击检查，这里会显示反馈。</div>
+      </div>
+
+      <div class="task" data-task="q3" data-answer="A"
+           data-ok="对！转向灯必须打满 3 秒以上再动方向。默念一二三。" data-no="不足 3 秒动方向会扣分甚至不合格。正确是打满 3 秒。"
+           data-src="原文依据：05 直接挂项 / 07 概念②" data-review="回到「07 关键概念②」复习">
+        <div class="q"><span class="qno">Q3</span>科三起步/变道/转弯，转向灯要打满多久才能动方向？</div>
+        <div class="opts">
+          <button class="opt" data-val="A">A. 3 秒以上</button>
+          <button class="opt" data-val="B">B. 1 秒</button>
+          <button class="opt" data-val="C">C. 5 秒</button>
+          <button class="opt" data-val="D">D. 打了就行，不用计时</button>
+        </div>
+        <button class="check">检查</button>
+        <div class="feedback" aria-live="polite">选择后点击检查，这里会显示反馈。</div>
+      </div>
+
+      <div class="task" data-task="q4" data-answer="A"
+           data-ok="对！靠边停车车身距右边线 30cm 以内不扣分，超 50cm 不合格。" data-no="30cm 以内不扣分；30~50cm 扣分；超 50cm 直接不合格。"
+           data-src="原文依据：07 概念④靠边停车" data-review="回到「07 关键概念④」复习">
+        <div class="q"><span class="qno">Q4</span>靠边停车，车身距右边线多少以内不扣分？</div>
+        <div class="opts">
+          <button class="opt" data-val="A">A. 30cm 以内</button>
+          <button class="opt" data-val="B">B. 50cm 以内</button>
+          <button class="opt" data-val="C">C. 10cm 以内</button>
+          <button class="opt" data-val="D">D. 没有限制</button>
+        </div>
+        <button class="check">检查</button>
+        <div class="feedback" aria-live="polite">选择后点击检查，这里会显示反馈。</div>
+      </div>
+
+      <div class="task" data-task="q5" data-multi="true" data-answer="A,B,C,D"
+           data-ok="全对！这四项都是科三'安全/程序动作缺失'，机器直接判 100 分。" data-no="这四项全是直接不合格项。漏选说明还没记全，复习第 05 节。"
+           data-src="原文依据：05 直接挂项清单" data-review="回到「05 直接挂项清单」复习">
+        <div class="q"><span class="qno">Q5</span>多选：科三哪些行为会直接不合格（扣 100 分）？</div>
+        <div class="opts">
+          <button class="opt" data-val="A">A. 斑马线前不点刹车</button>
+          <button class="opt" data-val="B">B. 带挡打车（未回空挡就启动）</button>
+          <button class="opt" data-val="C">C. 灯光模拟 5 秒内未操作</button>
+          <button class="opt" data-val="D">D. 转向灯没打满 3 秒就动方向</button>
+        </div>
+        <button class="check">检查</button>
+        <div class="feedback" aria-live="polite">选择后点击检查，这里会显示反馈。</div>
+      </div>
+
+      <div class="task" data-task="q6" data-answer="C"
+           data-ok="对！2 号线走向、项目顺序与其他三条差异最大，临场最易出错。" data-no="观山 4 条线中，2 号线差异最大，需重点记。"
+           data-src="原文依据：02 背景③ / 06 核心判断③" data-review="回到「02 零基础背景包」复习">
+        <div class="q"><span class="qno">Q6</span>苏州观山科三 4 条线中，哪条最需要重点记？</div>
+        <div class="opts">
+          <button class="opt" data-val="A">A. 1 号线</button>
+          <button class="opt" data-val="B">B. 3 号线</button>
+          <button class="opt" data-val="C">C. 2 号线</button>
+          <button class="opt" data-val="D">D. 4 号线</button>
+        </div>
+        <button class="check">检查</button>
+        <div class="feedback" aria-live="polite">选择后点击检查，这里会显示反馈。</div>
+      </div>
+    </section>
+
+    <!-- 09 -->
+    <section id="miss">
+      <span class="sec-id">09 · 误解与边界</span>
+      <h2>科三常见坑</h2>
+      <div class="card">
+        <h3>误解①：已减速了，过斑马线就不用点刹</h3>
+        <p><b>真相</b>：传感器要的是<strong>明确的点刹信号</strong>，不是"车速够慢"。即便已减速，也要做点刹动作，否则直接挂。</p>
+      </div>
+      <div class="card">
+        <h3>误解②：转向灯打了就能马上动方向</h3>
+        <p><b>真相</b>：必须<strong>满 3 秒</strong>。少一秒都算违规。</p>
+      </div>
+      <div class="card">
+        <h3>误解③：科三考驾驶技巧</h3>
+        <p><b>真相</b>：科三考的是<strong>安全意识</strong>。减速、观察、礼让的动作到位比开得溜重要得多。</p>
+      </div>
+      <div class="warn"><b>边界</b>：观山 4 条线具体路口、项目顺序<strong>以实地踩点和当次路线图为准</strong>。建议考前看抖音/B站实拍视频。</div>
+    </section>
+
+    <!-- 10 -->
+    <section id="report-sec">
+      <span class="sec-id">10 · 学习报告</span>
+      <h2>生成你的科目三报告</h2>
+      <div class="report-box">
+        <div class="rep-btns">
+          <button id="genReport">生成学习报告</button>
+          <button id="copyReport" class="alt">复制报告</button>
+        </div>
+        <div id="report">（点击"生成学习报告"后显示完成情况与错题清单。）</div>
+      </div>
+      <div class="wrong-box" style="margin-top:14px;">
+        <h3>📋 错题回流区</h3>
+        <ul id="wrongBox"><li style="color:#888">还没有错题。答错的题会自动收集到这里。</li></ul>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<footer>
+  这个工具帮你梳理科三流程和记忆点，不能替代实车练习和实地踩点。祝你一把过 🎉<br>
+  由 <a href="https://lyzbcy.github.io/" target="_blank" rel="noopener">捞鱼</a> 制作
+</footer>
+
+<div class="float-btn" id="floatBtn">🐟 关于捞鱼</div>
+<div class="modal-mask" id="modalMask">
+  <div class="modal">
+    <button class="close" id="closeModal">×</button>
+    <div class="author">
+      <img src="https://s41.ax1x.com/2025/12/05/pZmPZPH.png" alt="捞鱼">
+      <div>
+        <div class="name">捞鱼</div>
+        <div class="sig">「一个弱小但有梦想的开发者」</div>
+        <span class="studio">捞鱼工作室</span><br>
+        <a class="goto" href="https://lyzbcy.github.io/about/" target="_blank" rel="noopener">了解更多 →</a>
+      </div>
+    </div>
+    <div class="qr-grid">
+      <div class="qr-cell"><div class="ttl">QQ 学习群</div><img src="img/sticker/qq-group.jpg" alt="QQ群二维码"><div class="desc">扫码进群一起学习</div></div>
+      <div class="qr-cell"><div class="ttl">赞赏支持</div><img src="img/sticker/reward-qr.jpg" alt="赞赏二维码"><div class="desc">请捞鱼喝杯奶茶</div></div>
+      <div class="qr-cell">
+        <div class="ttl">微信表情包</div>
+        <div class="sticker-row"><img src="img/sticker/ok.png" alt=""><img src="img/sticker/no.png" alt=""><img src="img/sticker/study.png" alt=""></div>
+        <img src="img/sticker/sticker-qr.png" alt="微信表情包二维码">
+        <div class="desc">📱 长按或扫码使用</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var qc=document.getElementById('quizCount');
+  if(qc)qc.textContent=document.querySelectorAll('.task').length;
+  var mask=document.getElementById('modalMask');
+  document.getElementById('floatBtn').addEventListener('click',function(){mask.classList.add('open');});
+  document.getElementById('closeModal').addEventListener('click',function(){mask.classList.remove('open');});
+  mask.addEventListener('click',function(e){if(e.target===mask)mask.classList.remove('open');});
+})();
+</script>
+
+<script>
+(function(){
+  "use strict";
+  function $all(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s));}
+  function selectedVals(t){return $all('.opt.selected',t).map(function(o){return o.getAttribute('data-val');}).sort();}
+  function setFb(t,state,html){var fb=t.querySelector('.feedback');if(!fb)return;fb.className='feedback'+(state?(' '+state):'');fb.innerHTML=html;}
+  function updateBar(){
+    var all=$all('.task'),done=$all('.task[data-answered="1"]');
+    var fill=document.getElementById('barFill'),num=document.getElementById('barNum');
+    if(fill)fill.style.width=all.length?(done.length/all.length*100)+'%':'0%';
+    if(num)num.textContent=done.length+' / '+all.length;
+  }
+  function renderWrong(){
+    var box=document.getElementById('wrongBox');if(!box)return;
+    var wrong=$all('.task[data-answered="1"][data-correct="0"]');
+    if(!wrong.length){box.innerHTML='<li style="color:#888">还没有错题。答错的题会自动收集到这里。</li>';return;}
+    box.innerHTML='';
+    wrong.forEach(function(t){var li=document.createElement('li');li.textContent='【'+(t.getAttribute('data-task')||'')+'】'+(t.getAttribute('data-review')||'回到对应模块复习');box.appendChild(li);});
+  }
+  function check(t){
+    var type=t.getAttribute('data-type'),ok=false;
+    if(type==='selects'){
+      var sels=$all('select.match',t),allok=true,empty=false;
+      sels.forEach(function(s){if(!s.value)empty=true;if(s.value!==s.getAttribute('data-correct'))allok=false;});
+      if(empty){setFb(t,'no','请先把每一项都选好再检查。');return;}
+      ok=allok;
+    }else{
+      var sel=selectedVals(t);
+      if(!sel.length){setFb(t,'no','请先选择一个选项再检查。');return;}
+      var ans=(t.getAttribute('data-answer')||'').split(',').map(function(x){return x.trim();}).sort();
+      ok=(sel.join('|')===ans.join('|'));
+    }
+    var body=ok?(t.getAttribute('data-ok')||'回答正确。'):(t.getAttribute('data-no')||'再想想。');
+    var src=t.getAttribute('data-src');
+    setFb(t,ok?'ok':'no',(ok?'✅ ':'❌ ')+body+(src?('<span class="src">'+src+'</span>'):''));
+    t.setAttribute('data-answered','1');t.setAttribute('data-correct',ok?'1':'0');
+    updateBar();renderWrong();
+  }
+  function genReport(){
+    var box=document.getElementById('report');if(!box)return;
+    var all=$all('.task'),done=$all('.task[data-answered="1"]'),right=$all('.task[data-answered="1"][data-correct="1"]');
+    var lines=['=== 科目三学习报告 ===','完成题目：'+done.length+' / '+all.length,'答对：'+right.length+' 题',''];
+    var wrong=$all('.task[data-answered="1"][data-correct="0"]');
+    if(wrong.length){lines.push('我答错的题（建议复习）：');wrong.forEach(function(t){lines.push('- '+(t.getAttribute('data-task')||'')+'：'+(t.getAttribute('data-review')||''));});}
+    else{lines.push('暂无错题。');}
+    box.textContent=lines.join('\n');
+  }
+  document.addEventListener('click',function(e){
+    var c=e.target.closest?e.target:null;
+    var opt=c&&e.target.closest('.opt');
+    if(opt){var t=opt.closest('.task');if(!t)return;
+      if(t.getAttribute('data-multi')==='true'){opt.classList.toggle('selected');}
+      else{$all('.opt',t).forEach(function(o){o.classList.remove('selected');});opt.classList.add('selected');}
+      return;}
+    var btn=c&&e.target.closest('.check');
+    if(btn){var tk=btn.closest('.task');if(tk)check(tk);return;}
+    if(e.target&&e.target.id==='genReport'){genReport();return;}
+    if(e.target&&e.target.id==='copyReport'){var r=document.getElementById('report');if(r&&navigator.clipboard)navigator.clipboard.writeText(r.textContent);return;}
+  });
+  function init(){updateBar();renderWrong();}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
+</script>
+
+</body>
+</html>
