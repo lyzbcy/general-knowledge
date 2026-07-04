@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" font-family="-apple-system,'PingFang SC',sans-serif">
+  <rect width="480" height="320" fill="#FAF6EB"/>
+  <!-- 灯光操作杆示意 -->
+  <text x="240" y="30" text-anchor="middle" font-size="14" fill="#1E3A24" font-weight="bold">灯光操作（转向灯杆 + 危险报警灯按钮）</text>
+  <!-- 远近光 -->
+  <g transform="translate(40,70)">
+    <rect width="120" height="90" rx="8" fill="#fff" stroke="#1E3A24" stroke-width="2"/>
+    <circle cx="60" cy="40" r="22" fill="#BCD8EE" stroke="#1E3A24" stroke-width="1.5"/>
+    <text x="60" y="45" text-anchor="middle" font-size="20" fill="#1E3A24">💡</text>
+    <text x="60" y="80" text-anchor="middle" font-size="11" fill="#1E3A24" font-weight="bold">近光/远光</text>
+    <text x="60" y="105" text-anchor="middle" font-size="10" fill="#B5482A">杆往自己拉=交替</text>
+  </g>
+  <!-- 雾灯 -->
+  <g transform="translate(180,70)">
+    <rect width="120" height="90" rx="8" fill="#fff" stroke="#1E3A24" stroke-width="2"/>
+    <text x="60" y="45" text-anchor="middle" font-size="22">🌫️</text>
+    <text x="60" y="80" text-anchor="middle" font-size="11" fill="#1E3A24" font-weight="bold">雾灯</text>
+    <text x="60" y="105" text-anchor="middle" font-size="10" fill="#7A6E54">雾天必开</text>
+  </g>
+  <!-- 双闪 -->
+  <g transform="translate(320,70)">
+    <rect width="120" height="90" rx="8" fill="#fff" stroke="#B5482A" stroke-width="2"/>
+    <text x="60" y="45" text-anchor="middle" font-size="22">🔺</text>
+    <text x="60" y="80" text-anchor="middle" font-size="11" fill="#B5482A" font-weight="bold">危险报警闪光灯</text>
+    <text x="60" y="105" text-anchor="middle" font-size="10" fill="#B5482A">故障/事故/难移</text>
+  </g>
+  <!-- 口诀 -->
+  <text x="40" y="200" font-size="13" fill="#B5482A" font-weight="bold">灯光口诀（5秒内操作）：</text>
+  <text x="40" y="222" font-size="12" fill="#1A2018">通过/超越 → 远近光交替（拉两下）</text>
+  <text x="40" y="242" font-size="12" fill="#1A2018">跟车/会车/转弯 → 近光灯</text>
+  <text x="40" y="262" font-size="12" fill="#1A2018">照明不良 → 远光灯</text>
+  <text x="40" y="282" font-size="12" fill="#1A2018">故障/事故难移 → 示廓灯 + 双闪</text>
+  <text x="40" y="305" font-size="11" fill="#1E3A24" font-style="italic">雾天：雾灯 + 双闪 + 减速</text>
+</svg>

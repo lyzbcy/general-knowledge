@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" font-family="-apple-system,'PingFang SC',sans-serif">
+  <rect width="480" height="320" fill="#FAF6EB"/>
+  <path d="M 40 40 Q 180 40 180 160 Q 180 280 340 280 L 440 280" fill="none" stroke="#B5482A" stroke-width="3"/>
+  <path d="M 40 120 Q 120 120 120 160 Q 120 200 200 200 Q 320 200 320 240 L 440 240" fill="none" stroke="#1E3A24" stroke-width="2.5" stroke-dasharray="8,5"/>
+  <text x="100" y="80" text-anchor="middle" font-size="13" fill="#B5482A" font-weight="bold">S弯入口</text>
+  <text x="280" y="260" text-anchor="middle" font-size="13" fill="#B5482A" font-weight="bold">S弯出口</text>
+  <polygon points="120,160 114,148 126,150" fill="#1E3A24"/>
+  <polygon points="300,236 294,224 306,226" fill="#1E3A24"/>
+  <rect x="18" y="100" width="44" height="40" rx="6" fill="#BCD8EE" stroke="#1E3A24" stroke-width="1.5"/>
+  <text x="40" y="125" text-anchor="middle" font-size="10" fill="#1E3A24">入弯</text>
+  <text x="20" y="20" font-size="13" fill="#B5482A" font-weight="bold">要领：车头沿弯道边缘线走</text>
+  <text x="20" y="38" font-size="11" fill="#1A2018">左转盯右车头角 · 右转盯左车头角</text>
+  <text x="20" y="300" font-size="11" fill="#1A2018">不停车 · 不压线 · 匀速通过</text>
+</svg>

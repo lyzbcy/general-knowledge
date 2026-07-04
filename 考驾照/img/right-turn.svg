@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" font-family="-apple-system,'PingFang SC',sans-serif">
+  <rect width="480" height="360" fill="#FAF6EB"/>
+  <path d="M 80 40 L 80 200 L 320 200 L 320 340" fill="none" stroke="#B5482A" stroke-width="3"/>
+  <text x="180" y="130" text-anchor="middle" font-size="14" fill="#1E3A24" font-weight="bold">直角弯</text>
+  <circle cx="80" cy="200" r="7" fill="#B5482A"/>
+  <text x="90" y="222" font-size="12" fill="#B5482A" font-weight="bold">直角点</text>
+  <path d="M 40 340 L 40 210 Q 40 200 50 200 L 280 200 Q 290 200 290 210 L 290 340" fill="none" stroke="#1E3A24" stroke-width="2.5" stroke-dasharray="8,5"/>
+  <polygon points="40,265 34,277 46,277" fill="#1E3A24"/>
+  <rect x="18" y="280" width="44" height="60" rx="6" fill="#BCD8EE" stroke="#1E3A24" stroke-width="1.5"/>
+  <text x="40" y="315" text-anchor="middle" font-size="10" fill="#1E3A24">起点</text>
+  <line x1="50" y1="210" x2="50" y2="340" stroke="#F5E08A" stroke-width="3" stroke-dasharray="5,4"/>
+  <text x="55" y="335" font-size="10" fill="#6A5300">右侧30cm边距线</text>
+  <circle cx="80" cy="200" r="20" fill="none" stroke="#F5E08A" stroke-width="2" stroke-dasharray="3,3"/>
+  <text x="340" y="60" font-size="13" fill="#B5482A" font-weight="bold">⚠ 失分命门：</text>
+  <text x="340" y="80" font-size="11" fill="#1A2018">门把手/左后视镜下沿</text>
+  <text x="340" y="97" font-size="11" fill="#1A2018">盖住直角横线瞬间</text>
+  <text x="340" y="114" font-size="11" fill="#B5482A" font-weight="bold">→一把向左打满</text>
+  <text x="340" y="140" font-size="11" fill="#1A2018">压线根因：</text>
+  <text x="340" y="157" font-size="11" fill="#1A2018">打方向时机不对</text>
+  <text x="340" y="174" font-size="11" fill="#1A2018">（看错点/打晚了）</text>
+</svg>

@@ -208,3 +208,53 @@ footer a{color:#1d70b8;text-decoration:underline;font-weight:700;}
   .main{padding:20px 18px 50px;}
   .hero{flex-direction:column;text-align:center;}
 }
+
+/* ===== 语音磨耳播放器 ===== */
+.voice-bar{
+  position:fixed;left:0;right:0;bottom:0;z-index:80;
+  background:var(--forest);color:#EAF3E6;
+  padding:10px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:14px;
+  box-shadow:0 -2px 12px rgba(0,0,0,.15);
+}
+.voice-nosupport{justify-content:center;background:var(--brick);color:#fff;padding:14px;}
+.vp-head{display:flex;align-items:center;gap:8px;font-family:var(--font-head);font-size:.92rem;}
+.vp-head .vp-icon{font-size:1.1rem;}
+.vp-head b{color:#fff;}
+.vp-status{color:var(--marker);font-size:.82rem;font-family:var(--font-mono);margin-left:6px;}
+.vp-progress{display:flex;align-items:center;gap:10px;flex:1;min-width:200px;}
+.vp-bar{flex:1;height:8px;background:rgba(255,255,255,.18);border-radius:999px;overflow:hidden;}
+.vp-bar-fill{height:100%;background:var(--marker);width:0%;transition:width .3s;}
+.vp-prog{font-family:var(--font-mono);font-size:.78rem;color:var(--sage);white-space:nowrap;}
+.vp-controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
+.vp-btn{
+  background:var(--marker);color:#3A4A1A;border:none;border-radius:8px;
+  padding:7px 14px;cursor:pointer;font-family:var(--font-head);font-size:.86rem;font-weight:600;
+}
+.vp-btn:hover{background:#FFE89A;}
+.vp-btn.vp-play{background:var(--marker);}
+.vp-speed,.vp-voice{display:flex;align-items:center;gap:5px;font-size:.78rem;color:#CFE3C7;}
+.vp-speed select,.vp-voice select{
+  background:#fff;color:var(--ink);border:none;border-radius:6px;padding:4px 6px;
+  font-family:var(--font-body);font-size:.8rem;cursor:pointer;
+}
+.vp-voice select{max-width:130px;}
+.vp-tip{flex-basis:100%;font-size:.76rem;color:#F0C9BB;border-top:1px dashed rgba(255,255,255,.2);padding-top:6px;margin-top:2px;}
+.vp-tip b{color:var(--marker);}
+/* 给底部固定播放器留空间，避免遮挡内容 */
+body{padding-bottom:96px;}
+@media(max-width:820px){
+  .voice-bar{flex-direction:column;align-items:stretch;padding:10px 14px;}
+  .vp-progress{width:100%;}
+  .vp-controls{justify-content:center;}
+  body{padding-bottom:160px;}
+}
+
+/* ===== 图片辅助（科二/三） ===== */
+.fig{
+  background:#fff;border:1px solid #E6DCC2;border-radius:var(--radius-card);
+  padding:14px;margin:12px 0;text-align:center;
+}
+.fig img{max-width:100%;border-radius:8px;border:1px solid #EFE7D2;}
+.fig .cap{font-size:.8rem;color:#7A6E54;margin-top:8px;}
+.fig .cap b{color:var(--forest);}
+
